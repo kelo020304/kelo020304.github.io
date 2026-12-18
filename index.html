@@ -50,7 +50,7 @@
         </a>
       </div>
       <p class="profile-email">jiziheng@sjtu.edu.cn</p>
-      <p class="updated">Updated September 19, 2026</p>
+      <p class="updated">Updated December 18, 2026</p>
     </aside>
 
     <main>
@@ -59,14 +59,15 @@
         <h2>Hello, I'm Ziheng<span class="accent">.</span></h2>
         <p>I am a master's student at the <strong>Global Institute of Technology</strong>, <a href="https://en.sjtu.edu.cn/" target="_blank" rel="noopener">Shanghai Jiao Tong University</a>, advised by Prof. Tong Qin. I received my bachelor's degree in Vehicle Engineering from Beijing Institute of Technology.</p>
         <p>My research focuses on <strong>end-to-end policy learning and Sim-to-Real transfer</strong>. I build interactive digital twins of real scenes and use them to train and evaluate robot policies. I also work on vision-language-action models for manipulation and camera-based end-to-end autonomous parking.</p>
-        <p>I interned with Xiaomi's Embodied AI Division from April to August 6, 2026. I will join <strong>Zhuoyu</strong> on September 21, 2026. Before graduate school, I led the BIT Formula Student Driverless team and worked on autonomous racecars.</p>
+        <p>I am currently an algorithm engineering intern at <strong>Zhuoyu</strong>, where I work on pretraining robot manipulation policies. I previously interned with Xiaomi's Embodied AI Division. Before graduate school, I led the BIT Formula Student Driverless team and worked on autonomous racecars.</p>
         <div class="callout">I am interested in end-to-end algorithms for autonomous driving and robotics. For research discussions or opportunities, <a href="mailto:jiziheng@sjtu.edu.cn">please get in touch</a>.</div>
       </section>
 
       <section id="news">
         <h2>News</h2>
         <ul class="news-list">
-          <li><time datetime="2026-09-21">Sep. 2026</time><span>Joining <strong>Zhuoyu</strong> on September 21 (incoming).</span></li>
+          <li><span class="news-date">2026</span><span>Our paper <strong>RISC-3D</strong> was accepted to AAAI 2027.</span></li>
+          <li><time datetime="2026-09-21">Sep. 2026</time><span>Joined <strong>Zhuoyu</strong> as an algorithm engineering intern.</span></li>
           <li><time datetime="2026-08-06">Aug. 2026</time><span>Completed my internship at Xiaomi's Embodied AI Division.</span></li>
           <li><span class="news-date">2026</span><span><strong>Scene2Gym</strong>, my first-author paper, was accepted to IROS 2026.</span></li>
           <li><span class="news-date">2024</span><span><strong>ParkingE2E</strong> was accepted to IROS 2024 as an oral presentation.</span></li>
@@ -76,10 +77,20 @@
       <section id="publications">
         <div class="section-heading"><h2>Publications</h2><span class="section-note">Published &amp; accepted</span></div>
         <article class="publication">
+          <img src="assets/risc-3d.png" alt="Reconstructed living room with cabinet doors and a drawer open in simulation" width="578" height="246" loading="lazy">
+          <div>
+            <div class="badges"><span class="badge">AAAI 2027</span><span class="badge neutral">Third author</span></div>
+            <h3>RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures</h3>
+            <p class="authors">Fengyi Chen, Zhitao Wang, <strong>Ziheng Ji</strong>, Feng Qiu, Wenguo Hou, Xiaoran Wang, Ming Yang, Tong Qin</p>
+            <p class="description">RISC-3D turns real-world scans into interactive scenes for robot learning. It reconstructs rigid and articulated objects separately so that doors swing and drawers slide as they do in the original scene.</p>
+            <div class="tags"><span>3D reconstruction</span><span>Robot simulation</span></div>
+          </div>
+        </article>
+        <article class="publication">
           <img src="assets/scene2gym.png" alt="Scene2Gym real-scene reconstruction and robot simulation pipeline" width="240" height="155" loading="lazy">
           <div>
             <div class="badges"><span class="badge">IROS 2026</span><span class="badge neutral">First author</span></div>
-            <h3>Scene2Gym: Real-World Scenes to Interactive Robot Training Environments</h3>
+            <h3>Scene2Gym: Transforming Real-World Scenes into Interactive Training Environments for Robot Learning</h3>
             <p class="authors"><strong>Ziheng Ji</strong>, Fengyi Chen, Ziqian Wang, Zhitao Wang, Feng Qiu, Wenguo Hou, Ming Yang, Tong Qin</p>
             <p class="description">3DGS reconstruction and physics-rendering co-simulation for policy training. Real-robot success reached 70-82% with imitation learning and 56% with zero-shot visual RL.</p>
             <div class="tags"><span>Sim-to-Real</span><span>Robot learning</span><span>3DGS</span></div>
@@ -97,14 +108,16 @@
           </div>
         </article>
 
-        <p class="review-note">4 manuscripts are currently under review. Details are withheld during anonymous review.</p>
+        <p class="review-note">I withhold details of manuscripts under anonymous review.</p>
       </section>
 
       <section id="experience">
         <h2>Experience</h2>
-        <article class="experience-item incoming">
+        <article class="experience-item">
           <a href="https://www.zyt.com/zh" target="_blank" rel="noopener" aria-label="Zhuoyu official website"><img class="company-logo" src="assets/zhuoyu.jpg" alt="Zhuoyu ZYT" width="48" height="48" loading="lazy"></a>
-          <div><div class="entry-heading"><h3>Zhuoyu</h3><span class="date">Sep. 21, 2026 (expected)</span></div><p class="role">Algorithm Engineer Intern · Simulation and Post-Training Algorithms Department</p></div>
+          <div><div class="entry-heading"><h3>Zhuoyu</h3><span class="date">Sep. 21, 2026 – Jan. 15, 2027 (expected)</span></div><p class="role">Algorithm Engineer Intern · Simulation and Post-Training Algorithms Department</p>
+            <ul><li>Pretrain robot manipulation policies and define their action and state spaces.</li><li>Scale up training with demonstrations collected using the Universal Manipulation Interface (UMI).</li></ul>
+          </div>
         </article>
         <article class="experience-item">
           <img class="company-logo" src="assets/xiaomi.webp" alt="Xiaomi" width="48" height="48" loading="lazy">
